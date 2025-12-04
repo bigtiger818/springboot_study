@@ -1,0 +1,402 @@
+2025-11-30 22:17:26 [main] INFO  com.csoft.Project1Application - Starting Project1Application using Java 17.0.12 with PID 15880 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 22:17:26 [main] INFO  com.csoft.Project1Application - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 22:17:26 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-30 22:17:26 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-30 22:17:26 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 22:17:26 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 422 ms
+2025-11-30 22:17:26 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-11-30 22:17:26 [main] INFO  com.csoft.Project1Application - Started Project1Application in 0.942 seconds (process running for 1.318)
+2025-11-30 22:17:32 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30 22:17:32 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-30 22:17:32 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-11-30 22:17:32 [http-nio-8080-exec-1] INFO  com.csoft.web.HelloController - 日常开发打印日志！！
+2025-11-30 22:17:32 [http-nio-8080-exec-1] ERROR com.csoft.web.HelloController - 服务器展示异常日志！！
+2025-11-30 22:20:15 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 22:20:15 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-11-30 22:21:19.760 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 24044 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 22:21:19.762 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 22:21:20.175 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8080 (http)
+2025-11-30 22:21:20.184 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 22:21:20.184 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 22:21:20.209 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 423 ms
+2025-11-30 22:21:20.402 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8080 (http) with context path '/'
+2025-11-30 22:21:20.405 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.939 seconds (process running for 1.317)
+2025-11-30 22:21:25.812 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/].log(DirectJDKLog.java:168) - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30 22:21:25.812 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:523) - Initializing Servlet 'dispatcherServlet'
+2025-11-30 22:21:25.813 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:545) - Completed initialization in 1 ms
+2025-11-30 22:21:25.830 [http-nio-8080-exec-1] INFO  com.csoft.web.HelloController.hello(HelloController.java:14) - 日常开发打印日志！！
+2025-11-30 22:21:25.831 [http-nio-8080-exec-1] ERROR com.csoft.web.HelloController.hello(HelloController.java:15) - 服务器展示异常日志！！
+2025-11-30 22:23:26.280 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 22:23:26.306 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 22:23:27.784 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 12296 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 22:23:27.786 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 22:23:28.198 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8080 (http)
+2025-11-30 22:23:28.207 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 22:23:28.207 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 22:23:28.234 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 423 ms
+2025-11-30 22:23:28.429 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8080 (http) with context path '/'
+2025-11-30 22:23:28.432 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.952 seconds (process running for 1.309)
+2025-11-30 22:30:55.954 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 22:30:55.972 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 22:30:57.488 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 6392 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 22:30:57.490 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 22:30:57.901 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 22:30:57.910 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 22:30:57.910 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 22:30:57.942 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 428 ms
+2025-11-30 22:30:58.130 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8888 (http) with context path '/'
+2025-11-30 22:30:58.133 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.928 seconds (process running for 1.274)
+2025-11-30 22:31:24.915 [http-nio-8888-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/].log(DirectJDKLog.java:168) - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30 22:31:24.915 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:523) - Initializing Servlet 'dispatcherServlet'
+2025-11-30 22:31:24.916 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:545) - Completed initialization in 1 ms
+2025-11-30 22:31:24.933 [http-nio-8888-exec-1] INFO  com.csoft.web.HelloController.hello(HelloController.java:14) - 日常开发打印日志！！
+2025-11-30 22:31:24.934 [http-nio-8888-exec-1] ERROR com.csoft.web.HelloController.hello(HelloController.java:15) - 服务器展示异常日志！！
+2025-11-30 22:31:27.313 [http-nio-8888-exec-4] INFO  com.csoft.web.HelloController.hello(HelloController.java:14) - 日常开发打印日志！！
+2025-11-30 22:31:27.313 [http-nio-8888-exec-4] ERROR com.csoft.web.HelloController.hello(HelloController.java:15) - 服务器展示异常日志！！
+2025-11-30 22:44:53.860 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 22:44:53.879 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 22:44:56.124 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 12136 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 22:44:56.126 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 22:44:56.523 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 22:44:56.537 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 22:44:56.537 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 22:44:56.562 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 411 ms
+2025-11-30 22:44:56.752 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8888 (http) with context path '/'
+2025-11-30 22:44:56.755 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.929 seconds (process running for 1.285)
+2025-11-30 22:52:56.152 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 22:52:56.171 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 22:52:59.042 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 8736 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 22:52:59.044 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 22:52:59.453 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 22:52:59.461 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 22:52:59.462 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 22:52:59.488 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 420 ms
+2025-11-30 22:52:59.684 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8888 (http) with context path '/'
+2025-11-30 22:52:59.689 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.937 seconds (process running for 1.303)
+2025-11-30 22:53:04.393 [http-nio-8888-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/].log(DirectJDKLog.java:168) - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30 22:53:04.393 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:523) - Initializing Servlet 'dispatcherServlet'
+2025-11-30 22:53:04.394 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:545) - Completed initialization in 1 ms
+2025-11-30 22:53:04.411 [http-nio-8888-exec-1] INFO  com.csoft.web.HelloController.hello(HelloController.java:19) - 日常开发打印日志！！
+2025-11-30 22:53:04.411 [http-nio-8888-exec-1] ERROR com.csoft.web.HelloController.hello(HelloController.java:20) - 服务器展示异常日志！！
+2025-11-30 22:53:59.201 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 22:53:59.218 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 22:54:01.503 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 27312 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 22:54:01.506 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 22:54:01.932 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 22:54:01.941 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 22:54:01.941 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 22:54:01.966 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 437 ms
+2025-11-30 22:54:02.005 [main] WARN  o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext.refresh(AbstractApplicationContext.java:628) - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'helloController': Injection of autowired dependencies failed
+2025-11-30 22:54:02.006 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Stopping service [Tomcat]
+2025-11-30 22:54:02.013 [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger.logMessage(ConditionEvaluationReportLogger.java:82) - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-11-30 22:54:02.021 [main] ERROR org.springframework.boot.SpringApplication.reportFailure(SpringApplication.java:872) - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'helloController': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:498)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1446)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:602)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:983)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:620)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:765)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:454)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1374)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at com.csoft.Project1Application.main(Project1Application.java:10)
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'address' in value "${address}"
+	at org.springframework.util.PlaceholderResolutionException.withValue(PlaceholderResolutionException.java:81)
+	at org.springframework.util.PlaceholderParser$ParsedValue.resolve(PlaceholderParser.java:296)
+	at org.springframework.util.PlaceholderParser.replacePlaceholders(PlaceholderParser.java:129)
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:96)
+	at org.springframework.core.env.AbstractPropertyResolver.doResolvePlaceholders(AbstractPropertyResolver.java:286)
+	at org.springframework.core.env.AbstractPropertyResolver.resolveRequiredPlaceholders(AbstractPropertyResolver.java:257)
+	at org.springframework.context.support.PropertySourcesPlaceholderConfigurer.lambda$processProperties$0(PropertySourcesPlaceholderConfigurer.java:184)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.resolveEmbeddedValue(AbstractBeanFactory.java:959)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1672)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1651)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:763)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:747)
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:492)
+	... 19 common frames omitted
+2025-11-30 23:02:20.790 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 10400 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 23:02:20.792 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 23:02:21.192 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 23:02:21.201 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 23:02:21.201 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 23:02:21.233 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 417 ms
+2025-11-30 23:02:21.271 [main] WARN  o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext.refresh(AbstractApplicationContext.java:628) - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'helloController': Injection of autowired dependencies failed
+2025-11-30 23:02:21.273 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Stopping service [Tomcat]
+2025-11-30 23:02:21.280 [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger.logMessage(ConditionEvaluationReportLogger.java:82) - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-11-30 23:02:21.288 [main] ERROR org.springframework.boot.SpringApplication.reportFailure(SpringApplication.java:872) - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'helloController': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:498)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1446)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:602)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:983)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:620)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:765)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:454)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1374)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at com.csoft.Project1Application.main(Project1Application.java:10)
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'address' in value "${address}"
+	at org.springframework.util.PlaceholderResolutionException.withValue(PlaceholderResolutionException.java:81)
+	at org.springframework.util.PlaceholderParser$ParsedValue.resolve(PlaceholderParser.java:296)
+	at org.springframework.util.PlaceholderParser.replacePlaceholders(PlaceholderParser.java:129)
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:96)
+	at org.springframework.core.env.AbstractPropertyResolver.doResolvePlaceholders(AbstractPropertyResolver.java:286)
+	at org.springframework.core.env.AbstractPropertyResolver.resolveRequiredPlaceholders(AbstractPropertyResolver.java:257)
+	at org.springframework.context.support.PropertySourcesPlaceholderConfigurer.lambda$processProperties$0(PropertySourcesPlaceholderConfigurer.java:184)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.resolveEmbeddedValue(AbstractBeanFactory.java:959)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1672)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1651)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:763)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:747)
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:492)
+	... 19 common frames omitted
+2025-11-30 23:04:22.410 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 14548 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 23:04:22.413 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 23:04:22.831 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 23:04:22.839 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 23:04:22.839 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 23:04:22.863 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 426 ms
+2025-11-30 23:04:23.059 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8888 (http) with context path '/'
+2025-11-30 23:04:23.063 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.942 seconds (process running for 1.317)
+2025-11-30 23:04:47.828 [http-nio-8888-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/].log(DirectJDKLog.java:168) - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30 23:04:47.828 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:523) - Initializing Servlet 'dispatcherServlet'
+2025-11-30 23:04:47.829 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:545) - Completed initialization in 1 ms
+2025-11-30 23:04:47.847 [http-nio-8888-exec-1] INFO  com.csoft.web.HelloController.hello(HelloController.java:22) - 日常开发打印日志！！
+2025-11-30 23:04:47.847 [http-nio-8888-exec-1] ERROR com.csoft.web.HelloController.hello(HelloController.java:23) - 服务器展示异常日志！！
+2025-11-30 23:08:00.592 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 23:08:00.610 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 23:08:02.883 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 19192 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 23:08:02.885 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 23:08:03.314 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 23:08:03.323 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 23:08:03.324 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 23:08:03.347 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 437 ms
+2025-11-30 23:08:03.543 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8888 (http) with context path '/'
+2025-11-30 23:08:03.546 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.95 seconds (process running for 1.302)
+2025-11-30 23:08:08.126 [http-nio-8888-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/].log(DirectJDKLog.java:168) - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30 23:08:08.127 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:523) - Initializing Servlet 'dispatcherServlet'
+2025-11-30 23:08:08.127 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:545) - Completed initialization in 0 ms
+2025-11-30 23:08:08.145 [http-nio-8888-exec-1] INFO  com.csoft.web.HelloController.hello(HelloController.java:26) - 日常开发打印日志！！
+2025-11-30 23:08:08.145 [http-nio-8888-exec-1] ERROR com.csoft.web.HelloController.hello(HelloController.java:27) - 服务器展示异常日志！！
+2025-11-30 23:11:31.769 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 23:11:31.787 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 23:11:34.089 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 1768 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 23:11:34.091 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 23:11:34.487 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 23:11:34.496 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 23:11:34.497 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 23:11:34.529 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 413 ms
+2025-11-30 23:11:34.719 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8888 (http) with context path '/'
+2025-11-30 23:11:34.723 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.917 seconds (process running for 1.281)
+2025-11-30 23:11:49.359 [http-nio-8888-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/].log(DirectJDKLog.java:168) - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30 23:11:49.359 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:523) - Initializing Servlet 'dispatcherServlet'
+2025-11-30 23:11:49.360 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:545) - Completed initialization in 1 ms
+2025-11-30 23:11:49.377 [http-nio-8888-exec-1] INFO  com.csoft.web.HelloController.hello(HelloController.java:32) - 日常开发打印日志！！
+2025-11-30 23:11:49.378 [http-nio-8888-exec-1] ERROR com.csoft.web.HelloController.hello(HelloController.java:33) - 服务器展示异常日志！！
+2025-11-30 23:13:35.532 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 23:13:35.550 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 23:13:37.120 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 932 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 23:13:37.122 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 23:13:37.529 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 23:13:37.537 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 23:13:37.538 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 23:13:37.561 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 415 ms
+2025-11-30 23:13:37.757 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8888 (http) with context path '/'
+2025-11-30 23:13:37.760 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.928 seconds (process running for 1.314)
+2025-11-30 23:14:18.161 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 23:14:18.187 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 23:14:20.436 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 26848 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 23:14:20.439 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 23:14:20.830 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 23:14:20.844 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 23:14:20.844 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 23:14:20.876 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 413 ms
+2025-11-30 23:14:21.071 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8888 (http) with context path '/'
+2025-11-30 23:14:21.074 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.92 seconds (process running for 1.274)
+2025-11-30 23:14:24.300 [http-nio-8888-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/].log(DirectJDKLog.java:168) - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30 23:14:24.300 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:523) - Initializing Servlet 'dispatcherServlet'
+2025-11-30 23:14:24.301 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:545) - Completed initialization in 0 ms
+2025-11-30 23:14:24.318 [http-nio-8888-exec-1] INFO  com.csoft.web.HelloController.hello(HelloController.java:32) - 日常开发打印日志！！
+2025-11-30 23:14:24.319 [http-nio-8888-exec-1] ERROR com.csoft.web.HelloController.hello(HelloController.java:33) - 服务器展示异常日志！！
+2025-11-30 23:14:25.992 [http-nio-8888-exec-2] INFO  com.csoft.web.HelloController.hello(HelloController.java:32) - 日常开发打印日志！！
+2025-11-30 23:14:25.992 [http-nio-8888-exec-2] ERROR com.csoft.web.HelloController.hello(HelloController.java:33) - 服务器展示异常日志！！
+2025-11-30 23:21:54.043 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 23:21:54.061 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 23:21:56.528 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 18092 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 23:21:56.530 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 23:21:56.927 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 23:21:56.941 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 23:21:56.941 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 23:21:56.973 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 420 ms
+2025-11-30 23:21:57.012 [main] WARN  o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext.refresh(AbstractApplicationContext.java:628) - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'helloController': Injection of autowired dependencies failed
+2025-11-30 23:21:57.014 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Stopping service [Tomcat]
+2025-11-30 23:21:57.020 [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger.logMessage(ConditionEvaluationReportLogger.java:82) - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-11-30 23:21:57.029 [main] ERROR org.springframework.boot.SpringApplication.reportFailure(SpringApplication.java:872) - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'helloController': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:498)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1446)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:602)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:983)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:620)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:765)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:454)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1374)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at com.csoft.Project1Application.main(Project1Application.java:10)
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'address[0]' in value "${address[0]}"
+	at org.springframework.util.PlaceholderResolutionException.withValue(PlaceholderResolutionException.java:81)
+	at org.springframework.util.PlaceholderParser$ParsedValue.resolve(PlaceholderParser.java:296)
+	at org.springframework.util.PlaceholderParser.replacePlaceholders(PlaceholderParser.java:129)
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:96)
+	at org.springframework.core.env.AbstractPropertyResolver.doResolvePlaceholders(AbstractPropertyResolver.java:286)
+	at org.springframework.core.env.AbstractPropertyResolver.resolveRequiredPlaceholders(AbstractPropertyResolver.java:257)
+	at org.springframework.context.support.PropertySourcesPlaceholderConfigurer.lambda$processProperties$0(PropertySourcesPlaceholderConfigurer.java:184)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.resolveEmbeddedValue(AbstractBeanFactory.java:959)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1672)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1651)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:763)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:747)
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:492)
+	... 19 common frames omitted
+2025-11-30 23:23:29.307 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 21336 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 23:23:29.309 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 23:23:29.706 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 23:23:29.714 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 23:23:29.715 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 23:23:29.746 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 413 ms
+2025-11-30 23:23:29.786 [main] WARN  o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext.refresh(AbstractApplicationContext.java:628) - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'helloController': Injection of autowired dependencies failed
+2025-11-30 23:23:29.787 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Stopping service [Tomcat]
+2025-11-30 23:23:29.794 [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger.logMessage(ConditionEvaluationReportLogger.java:82) - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-11-30 23:23:29.802 [main] ERROR org.springframework.boot.SpringApplication.reportFailure(SpringApplication.java:872) - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'helloController': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:498)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1446)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:602)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:983)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:620)
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:765)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:454)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1374)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at com.csoft.Project1Application.main(Project1Application.java:10)
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'address[0]' in value "${address[0]}"
+	at org.springframework.util.PlaceholderResolutionException.withValue(PlaceholderResolutionException.java:81)
+	at org.springframework.util.PlaceholderParser$ParsedValue.resolve(PlaceholderParser.java:296)
+	at org.springframework.util.PlaceholderParser.replacePlaceholders(PlaceholderParser.java:129)
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:96)
+	at org.springframework.core.env.AbstractPropertyResolver.doResolvePlaceholders(AbstractPropertyResolver.java:286)
+	at org.springframework.core.env.AbstractPropertyResolver.resolveRequiredPlaceholders(AbstractPropertyResolver.java:257)
+	at org.springframework.context.support.PropertySourcesPlaceholderConfigurer.lambda$processProperties$0(PropertySourcesPlaceholderConfigurer.java:184)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.resolveEmbeddedValue(AbstractBeanFactory.java:959)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1672)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1651)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:763)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:747)
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:492)
+	... 19 common frames omitted
+2025-11-30 23:25:02.901 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 26468 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 23:25:02.904 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 23:25:03.320 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 23:25:03.334 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 23:25:03.334 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 23:25:03.358 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 430 ms
+2025-11-30 23:25:03.559 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8888 (http) with context path '/'
+2025-11-30 23:25:03.563 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.95 seconds (process running for 1.299)
+2025-11-30 23:25:12.764 [http-nio-8888-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/].log(DirectJDKLog.java:168) - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30 23:25:12.764 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:523) - Initializing Servlet 'dispatcherServlet'
+2025-11-30 23:25:12.765 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:545) - Completed initialization in 1 ms
+2025-11-30 23:25:12.783 [http-nio-8888-exec-1] INFO  com.csoft.web.HelloController.hello(HelloController.java:36) - 日常开发打印日志！！
+2025-11-30 23:25:12.783 [http-nio-8888-exec-1] ERROR com.csoft.web.HelloController.hello(HelloController.java:37) - 服务器展示异常日志！！
+2025-11-30 23:25:14.002 [http-nio-8888-exec-2] INFO  com.csoft.web.HelloController.hello(HelloController.java:36) - 日常开发打印日志！！
+2025-11-30 23:25:14.002 [http-nio-8888-exec-2] ERROR com.csoft.web.HelloController.hello(HelloController.java:37) - 服务器展示异常日志！！
+2025-11-30 23:27:24.535 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 23:27:24.553 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 23:27:27.215 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 19700 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 23:27:27.217 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:661) - No active profile set, falling back to 1 default profile: "default"
+2025-11-30 23:27:27.635 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 23:27:27.649 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 23:27:27.649 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 23:27:27.677 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 436 ms
+2025-11-30 23:27:27.875 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8888 (http) with context path '/'
+2025-11-30 23:27:27.878 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.94 seconds (process running for 1.291)
+2025-11-30 23:27:33.899 [http-nio-8888-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/].log(DirectJDKLog.java:168) - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-30 23:27:33.899 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:523) - Initializing Servlet 'dispatcherServlet'
+2025-11-30 23:27:33.900 [http-nio-8888-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet.initServletBean(FrameworkServlet.java:545) - Completed initialization in 1 ms
+2025-11-30 23:27:33.918 [http-nio-8888-exec-1] INFO  com.csoft.web.HelloController.hello(HelloController.java:36) - 日常开发打印日志！！
+2025-11-30 23:27:33.918 [http-nio-8888-exec-1] ERROR com.csoft.web.HelloController.hello(HelloController.java:37) - 服务器展示异常日志！！
+2025-11-30 23:42:56.150 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 23:42:56.169 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 23:42:57.796 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 19164 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 23:42:57.799 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:667) - The following 1 profile is active: "dev"
+2025-11-30 23:42:58.199 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8888 (http)
+2025-11-30 23:42:58.208 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 23:42:58.209 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 23:42:58.240 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 416 ms
+2025-11-30 23:42:58.431 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8888 (http) with context path '/'
+2025-11-30 23:42:58.434 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.922 seconds (process running for 1.275)
+2025-11-30 23:43:07.546 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 23:43:07.564 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete
+2025-11-30 23:43:09.196 [main] INFO  com.csoft.Project1Application.logStarting(StartupInfoLogger.java:54) - Starting Project1Application using Java 17.0.12 with PID 14516 (E:\workspace\springboots\project1\target\classes started by hz in E:\workspace\springboots)
+2025-11-30 23:43:09.199 [main] INFO  com.csoft.Project1Application.logStartupProfileInfo(SpringApplication.java:667) - The following 1 profile is active: "pro"
+2025-11-30 23:43:09.607 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:114) - Tomcat initialized with port 8080 (http)
+2025-11-30 23:43:09.616 [main] INFO  org.apache.catalina.core.StandardService.log(DirectJDKLog.java:168) - Starting service [Tomcat]
+2025-11-30 23:43:09.621 [main] INFO  org.apache.catalina.core.StandardEngine.log(DirectJDKLog.java:168) - Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-30 23:43:09.647 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer.prepareWebApplicationContext(WebApplicationContextInitializer.java:77) - Root WebApplicationContext: initialization completed in 424 ms
+2025-11-30 23:43:09.840 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer.start(TomcatWebServer.java:240) - Tomcat started on port 8080 (http) with context path '/'
+2025-11-30 23:43:09.844 [main] INFO  com.csoft.Project1Application.logStarted(StartupInfoLogger.java:60) - Started Project1Application in 0.941 seconds (process running for 1.284)
+2025-11-30 23:50:35.692 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown.shutDownGracefully(GracefulShutdown.java:54) - Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-30 23:50:35.711 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown.doShutdown(GracefulShutdown.java:76) - Graceful shutdown complete

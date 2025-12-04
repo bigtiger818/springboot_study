@@ -1,0 +1,29 @@
+# 配置文件
+# 优先级 properties > yml > yaml
+# yml配置大小写敏感
+# yml值前必须带有一个空格
+
+server:
+  port: 8080
+
+person:
+  name: 张三
+  address:
+    - beijing
+    - shanghai
+
+
+msg1: 'hello \n world'   # 单引号忽略转义
+msg2: "hello \n world"   # 双引号不会忽略转义
+
+
+logging:
+  level:
+    com.yourpackage: DEBUG
+    org.springframework: INFO
+    root: INFO
+  file:
+    name: logs/springboots-project1.log
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50}.%M\\(%F:%L\\) - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{50}.%M\\(%F:%L\\) - %msg%n"
